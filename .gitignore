@@ -7,3 +7,6 @@ config.env
 !package.json
 .venv/
 venv/
+
+# Local Netlify folder
+.netlify
